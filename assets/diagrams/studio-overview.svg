@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 316" width="920" height="316" role="img" aria-label="Skill Family Studio 单端口架构与零侵入存储示意图">
+  <defs>
+    <linearGradient id="st-center-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="st-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#60a5fa"/>
+    </marker>
+  </defs>
+
+  <!-- Self-contained high-contrast dark slate canvas (legible in both Light & Dark site themes) -->
+  <rect x="2" y="2" width="916" height="312" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Left box: Read-only inputs -->
+  <rect x="26" y="32" width="232" height="252" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <rect x="44" y="48" width="76" height="22" rx="11" fill="#334155"/>
+  <text x="82" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">01 只读输入</text>
+  <text x="44" y="92" font-size="14.5" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">只读采集的本地输入源</text>
+  <text x="44" y="120" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 单仓或多仓制品图与版本锁</text>
+  <text x="44" y="144" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 用户故事、需求、场景与设计稿</text>
+  <text x="44" y="168" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• Archify 业务逻辑图 (沙箱隔离)</text>
+  <text x="44" y="192" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 执行计划与测试核收收据</text>
+  <text x="44" y="216" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 多宿主智能体会话记录</text>
+  <text x="44" y="262" font-size="12" font-weight="600" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">✓ 受审仓库 Git 跟踪文件零改动</text>
+
+  <!-- Connector 1 -->
+  <line x1="262" y1="158" x2="298" y2="158" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#st-arrow)"/>
+
+  <!-- Center box: Single-port Loopback Server -->
+  <rect x="306" y="24" width="344" height="268" rx="14" fill="url(#st-center-grad)" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="326" y="54" font-size="15" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">单端口回环服务 (127.0.0.1:57630)</text>
+
+  <rect x="326" y="70" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="342" y="90" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">审阅与对齐 · 宽屏制品图谱</text>
+  <text x="342" y="108" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">故事优先折叠树、三层对齐体检与跨仓互跳</text>
+
+  <rect x="326" y="126" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="342" y="146" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">全周期协同 · 模板新建向导</text>
+  <text x="342" y="164" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">编排蓝图防自审校验 + 官方脚手架预演建项</text>
+
+  <rect x="326" y="182" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="342" y="202" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">运行监控 · 最小样例试跑</text>
+  <text x="342" y="220" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">任务推进树、多宿主编队与禁网沙箱对账</text>
+
+  <text x="326" y="262" font-size="11.5" font-weight="600" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">安全防线：回环 Origin + X-Studio-Request + CSRF</text>
+
+  <!-- Connector 2 -->
+  <line x1="654" y1="158" x2="690" y2="158" stroke="#60a5fa" stroke-width="2" marker-end="url(#st-arrow)"/>
+
+  <!-- Right box: Controlled local outputs -->
+  <rect x="698" y="32" width="196" height="252" rx="12" fill="#1e293b" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="716" y="48" width="76" height="22" rx="11" fill="#064e3b"/>
+  <text x="754" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#6ee7b7" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">02 受控落盘</text>
+  <text x="716" y="92" font-size="14.5" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">受控本地输出</text>
+  <text x="716" y="118" font-size="12" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">.skill-family-studio/</text>
+  <text x="716" y="138" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• reviews.json 批注台账</text>
+  <text x="716" y="158" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 项目说明覆写与运行源</text>
+  <text x="716" y="178" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 沙箱试跑密封记录</text>
+  <text x="716" y="212" font-size="12" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">一键导出交付物</text>
+  <text x="716" y="232" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• Markdown 验收清单</text>
+  <text x="716" y="252" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 离线聚合 JSON 快照</text>
+</svg>
