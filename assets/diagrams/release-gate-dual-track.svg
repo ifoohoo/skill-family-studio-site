@@ -1,98 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="三真值发布门禁与 v1 线上稳跑、v2 隔离草稿双轨演进示意图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" role="img" aria-label="三真值发布门禁与 v1 正式版 / v2 隔离草稿双轨生命周期图">
   <defs>
-    <linearGradient id="rg-accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#059669"/>
-      <stop offset="1" stop-color="#047857"/>
-    </linearGradient>
-    <marker id="rg-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 z" class="rg-arrow-head"/>
+    <marker id="arr-g1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-e"/>
+    </marker>
+    <marker id="arr-g2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-a"/>
     </marker>
   </defs>
   <style>
-    :root {
-      color-scheme: light dark;
-      color: #0f172a;
-      --rg-bg: rgba(16, 185, 129, 0.04);
-      --rg-border: rgba(100, 116, 139, 0.28);
-      --rg-card: rgba(99, 102, 241, 0.08);
-      --rg-stroke: rgba(99, 102, 241, 0.36);
-      --rg-gate: rgba(16, 185, 129, 0.1);
-      --rg-gate-stroke: rgba(16, 185, 129, 0.46);
-      --rg-draft: rgba(245, 158, 11, 0.09);
-      --rg-draft-stroke: rgba(217, 119, 6, 0.46);
-      --rg-body: rgba(51, 65, 85, 0.88);
-      --rg-line: rgba(16, 185, 129, 0.85);
-      --rg-pill: rgba(99, 102, 241, 0.16);
-      --rg-pill-ink: #4338ca;
-    }
+    .c-i { fill: rgba(79, 70, 229, 0.08); stroke: rgba(79, 70, 229, 0.36); stroke-width: 1.4; }
+    .c-e { fill: rgba(16, 185, 129, 0.09); stroke: rgba(16, 185, 129, 0.44); stroke-width: 1.5; }
+    .c-e-strong { fill: rgba(16, 185, 129, 0.14); stroke: #059669; stroke-width: 1.8; }
+    .c-a { fill: rgba(245, 158, 11, 0.10); stroke: rgba(245, 158, 11, 0.44); stroke-width: 1.4; }
+    .p-i { fill: rgba(79, 70, 229, 0.16); }
+    .p-e { fill: rgba(16, 185, 129, 0.20); }
+    .p-a { fill: rgba(245, 158, 11, 0.22); }
+    .t-h { font: 700 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+    .t-b { font: 500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+    .t-pi { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #4338ca; }
+    .t-pe { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #047857; }
+    .t-pa { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #b45309; }
+    .t-lbl-e { font: 600 11px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #047857; }
+    .t-lbl-a { font: 600 11px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #b45309; }
+    .ln-e { stroke: #059669; stroke-width: 1.7; fill: none; }
+    .ln-a { stroke: #d97706; stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
+    .arr-e { fill: #059669; }
+    .arr-a { fill: #d97706; }
     @media (prefers-color-scheme: dark) {
-      :root {
-        color: #f1f5f9;
-        --rg-bg: rgba(16, 185, 129, 0.07);
-        --rg-border: rgba(148, 163, 184, 0.25);
-        --rg-card: rgba(99, 102, 241, 0.15);
-        --rg-stroke: rgba(129, 140, 248, 0.46);
-        --rg-gate: rgba(16, 185, 129, 0.16);
-        --rg-gate-stroke: rgba(52, 211, 153, 0.5);
-        --rg-draft: rgba(245, 158, 11, 0.15);
-        --rg-draft-stroke: rgba(251, 191, 36, 0.5);
-        --rg-body: rgba(203, 213, 225, 0.9);
-        --rg-line: rgba(52, 211, 153, 0.92);
-        --rg-pill: rgba(129, 140, 248, 0.22);
-        --rg-pill-ink: #c7d2fe;
-      }
+      .c-i { fill: rgba(129, 140, 248, 0.12); stroke: rgba(129, 140, 248, 0.45); }
+      .c-e { fill: rgba(16, 185, 129, 0.13); stroke: rgba(52, 211, 153, 0.45); }
+      .c-e-strong { fill: rgba(16, 185, 129, 0.20); stroke: #34d399; }
+      .c-a { fill: rgba(245, 158, 11, 0.13); stroke: rgba(251, 191, 36, 0.46); }
+      .p-i { fill: rgba(129, 140, 248, 0.24); }
+      .p-e { fill: rgba(52, 211, 153, 0.24); }
+      .p-a { fill: rgba(251, 191, 36, 0.24); }
+      .t-h { fill: #f1f5f9; }
+      .t-b { fill: #cbd5e1; }
+      .t-pi { fill: #c7d2fe; }
+      .t-pe { fill: #6ee7b7; }
+      .t-pa { fill: #fcd34d; }
+      .t-lbl-e { fill: #6ee7b7; }
+      .t-lbl-a { fill: #fcd34d; }
+      .ln-e { stroke: #34d399; }
+      .ln-a { stroke: #fbbf24; }
+      .arr-e { fill: #34d399; }
+      .arr-a { fill: #fbbf24; }
     }
-    .rg-frame { fill: var(--rg-bg); stroke: var(--rg-border); stroke-width: 1.5; }
-    .rg-card { fill: var(--rg-card); stroke: var(--rg-stroke); stroke-width: 1.4; }
-    .rg-gate { fill: var(--rg-gate); stroke: var(--rg-gate-stroke); stroke-width: 1.6; }
-    .rg-draft { fill: var(--rg-draft); stroke: var(--rg-draft-stroke); stroke-width: 1.4; }
-    .rg-pill { fill: var(--rg-pill); }
-    .rg-pill-text { fill: var(--rg-pill-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
-    .rg-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; }
-    .rg-body { fill: var(--rg-body); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11.5px; }
-    .rg-conn { stroke: var(--rg-line); stroke-width: 2; }
-    .rg-arrow-head { fill: var(--rg-line); }
-    .rg-live-title { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; }
-    .rg-live-body { fill: #d1fae5; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11.5px; }
   </style>
 
-  <rect x="2" y="2" width="916" height="266" rx="16" class="rg-frame"/>
+  <!-- Left: Three-Truth + Governance Release Gate -->
+  <rect x="8" y="14" width="276" height="232" rx="11" class="c-i"/>
+  <rect x="22" y="28" width="166" height="22" rx="11" class="p-i"/>
+  <text x="32" y="43" class="t-pi">三真值 + 治理态发布门禁</text>
+  <text x="22" y="72" class="t-h">四项全过才解锁发布批准</text>
 
-  <!-- Left: 3-Truth + pending_confirm -->
-  <rect x="22" y="24" width="276" height="222" rx="12" class="rg-card"/>
-  <rect x="38" y="38" width="116" height="20" rx="10" class="rg-pill"/>
-  <text x="96" y="52" text-anchor="middle" class="rg-pill-text">三真值 + 治理门禁</text>
-  <text x="38" y="80" class="rg-title">全部达标才放行发布批准</text>
-  <text x="38" y="106" class="rg-body">1. 审阅签收：零未解决批注与待修项</text>
-  <text x="38" y="130" class="rg-body">2. 自动化实测：本机冒烟/全量通过</text>
-  <text x="38" y="150" class="rg-body">   且摘要与当前磁盘源码完全一致</text>
-  <text x="38" y="174" class="rg-body">3. 无小抄盲测：eval-vault 全量命中</text>
-  <text x="38" y="198" class="rg-body">4. 治理态清零：无 pending_confirm</text>
-  <text x="38" y="222" class="rg-body">5. 必填 runtimeLlm: none | required</text>
+  <text x="22" y="98" class="t-b">1. 审阅零未决：无待处理批注、</text>
+  <text x="38" y="116" class="t-b">「需修改」条目与 #RET 退回单</text>
+  <text x="22" y="140" class="t-b">2. 本机实测通过：冒烟/全量签名</text>
+  <text x="38" y="158" class="t-b">摘要与当前磁盘源码完全一致</text>
+  <text x="22" y="182" class="t-b">3. 无小抄盲测全过：放行/拦下</text>
+  <text x="38" y="200" class="t-b">样本定标 100% 命中（纯文档豁免）</text>
+  <text x="22" y="224" class="t-b">4. 治理态清零：无 pending_confirm</text>
 
-  <line x1="302" y1="135" x2="334" y2="135" class="rg-conn" marker-end="url(#rg-arrow)"/>
+  <!-- Center: Atomic Pointer & Clean Package -->
+  <rect x="318" y="14" width="204" height="142" rx="11" class="c-e"/>
+  <rect x="330" y="28" width="132" height="22" rx="11" class="p-e"/>
+  <text x="340" y="43" class="t-pe">原子发布与净室打包</text>
+  <text x="330" y="72" class="t-h">切换正式版指针</text>
+  <text x="330" y="96" class="t-b">- 原子更新 current-release.json</text>
+  <text x="330" y="116" class="t-b">- 不依赖系统符号链接</text>
+  <text x="330" y="136" class="t-b">- 导出 .skillpack 须填 runtimeLlm</text>
 
-  <!-- Middle: Atomic Release Pointer -->
-  <rect x="340" y="56" width="224" height="158" rx="12" class="rg-gate"/>
-  <text x="358" y="86" class="rg-title">原子指针与净室打包</text>
-  <text x="358" y="112" class="rg-body">• current-release.json 原子切换</text>
-  <text x="358" y="134" class="rg-body">• 历史正式版不可变快照可回退</text>
-  <text x="358" y="156" class="rg-body">• 白名单 .skillpack 自动剔除凭据</text>
-  <text x="358" y="178" class="rg-body">• SHA-256 完整性校验与防软链</text>
-  <text x="358" y="200" class="rg-body">• 跑批全程钉死开跑时的 releaseId</text>
+  <!-- Top Right: v1 Production -->
+  <rect x="556" y="14" width="216" height="142" rx="11" class="c-e-strong"/>
+  <rect x="568" y="28" width="122" height="22" rx="11" class="p-e"/>
+  <text x="578" y="43" class="t-pe">v1 线上正式版</text>
+  <text x="568" y="72" class="t-h">同事纯净运行台稳跑</text>
+  <text x="568" y="96" class="t-b">- 同事只读运行，不受改版干扰</text>
+  <text x="568" y="116" class="t-b">- 白名单净室打包 + SHA-256</text>
+  <text x="568" y="136" class="t-b">- 支持一键回滚至前一正式版</text>
 
-  <line x1="568" y1="98" x2="600" y2="80" class="rg-conn" marker-end="url(#rg-arrow)"/>
-  <line x1="568" y1="172" x2="600" y2="190" class="rg-conn" marker-end="url(#rg-arrow)"/>
+  <!-- Bottom Right: v2 Isolated Draft -->
+  <rect x="394" y="182" width="378" height="114" rx="11" class="c-a"/>
+  <rect x="408" y="194" width="152" height="22" rx="11" class="p-a"/>
+  <text x="418" y="209" class="t-pa">v2 固定路径隔离草稿</text>
+  <text x="408" y="236" class="t-h">作者迭代新规则与补错例，不影响线上 v1</text>
+  <text x="408" y="258" class="t-b">- 独立隔离工作树演进，完成后回到左侧门禁重新验收</text>
+  <text x="408" y="278" class="t-b">- 全部通过后再原子转正覆盖 v1 指针</text>
 
-  <!-- Right Top: v1 Live -->
-  <rect x="606" y="24" width="292" height="104" rx="12" fill="url(#rg-accent)"/>
-  <text x="624" y="52" class="rg-live-title">v1 线上正式版（服务同事稳跑）</text>
-  <text x="624" y="76" class="rg-live-body">• 同事纯净运行台持续正常核验与放行</text>
-  <text x="624" y="98" class="rg-live-body">• 不受作者草稿试改影响，异常可一键回退</text>
+  <!-- Forward arrows: Gate -> Atomic Switch -> v1 -->
+  <path d="M 284 85 L 316 85" class="ln-e" marker-end="url(#arr-g1)"/>
+  <text x="286" y="74" class="t-lbl-e">放行</text>
 
-  <!-- Right Bottom: v2 Draft -->
-  <rect x="606" y="142" width="292" height="104" rx="12" class="rg-draft"/>
-  <text x="624" y="170" class="rg-title">v2 固定路径隔离草稿（迭代演进）</text>
-  <text x="624" y="194" class="rg-body">• 固定路径保持多轮 CLI 续聊不断链</text>
-  <text x="624" y="216" class="rg-body">• 随时「放弃草稿」安全撤回，达标再转正</text>
+  <path d="M 522 85 L 554 85" class="ln-e" marker-end="url(#arr-g1)"/>
+  <text x="524" y="74" class="t-lbl-e">转正</text>
+
+  <!-- Draft branch from v1 down to v2 -->
+  <path d="M 664 156 L 664 180" class="ln-a" marker-end="url(#arr-g2)"/>
+  <text x="672" y="172" class="t-lbl-a">派生新草稿</text>
+
+  <!-- Loopback arrow: v2 back to Gate for verification -->
+  <path d="M 394 258 L 146 258 L 146 248" class="ln-a" marker-end="url(#arr-g2)"/>
+  <text x="16" y="278" class="t-lbl-a">v2 草稿改完回流左侧门禁全量复验，达标后再原子转正</text>
 </svg>

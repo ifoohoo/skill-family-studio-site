@@ -1,135 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Skill Family Studio 单端口跨智能体编排与仓外隔离架构图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-label="Skill Family Studio 本地单端口跨智能体工程编排全景图">
   <defs>
-    <linearGradient id="st-accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4f46e5"/>
-      <stop offset="1" stop-color="#3730a3"/>
-    </linearGradient>
-    <marker id="st-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 z" class="st-arrow-head"/>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-i"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-e"/>
     </marker>
   </defs>
   <style>
-    :root {
-      color-scheme: light dark;
-      color: #0f172a;
-      --st-bg: rgba(99, 102, 241, 0.04);
-      --st-border: rgba(100, 116, 139, 0.28);
-      --st-card: rgba(99, 102, 241, 0.07);
-      --st-card-stroke: rgba(99, 102, 241, 0.36);
-      --st-center: rgba(79, 70, 229, 0.08);
-      --st-center-stroke: rgba(79, 70, 229, 0.52);
-      --st-subcard: rgba(15, 23, 42, 0.04);
-      --st-guard: rgba(16, 185, 129, 0.08);
-      --st-guard-stroke: rgba(16, 185, 129, 0.44);
-      --st-pill: rgba(99, 102, 241, 0.15);
-      --st-pill-ink: #4338ca;
-      --st-guard-pill: rgba(16, 185, 129, 0.16);
-      --st-guard-ink: #047857;
-      --st-body: rgba(51, 65, 85, 0.88);
-      --st-muted: rgba(71, 85, 105, 0.82);
-      --st-line: rgba(79, 70, 229, 0.85);
-    }
+    .bg-indigo { fill: rgba(79, 70, 229, 0.08); stroke: rgba(79, 70, 229, 0.36); stroke-width: 1.4; }
+    .bg-indigo-deep { fill: rgba(79, 70, 229, 0.14); stroke: rgba(79, 70, 229, 0.45); stroke-width: 1.4; }
+    .bg-slate { fill: rgba(15, 23, 42, 0.035); stroke: rgba(100, 116, 139, 0.30); stroke-width: 1.3; }
+    .bg-emerald { fill: rgba(16, 185, 129, 0.09); stroke: rgba(16, 185, 129, 0.38); stroke-width: 1.4; }
+    .bg-amber { fill: rgba(245, 158, 11, 0.10); stroke: rgba(245, 158, 11, 0.40); stroke-width: 1.4; }
+    .pill-i { fill: rgba(79, 70, 229, 0.16); }
+    .pill-e { fill: rgba(16, 185, 129, 0.18); }
+    .pill-a { fill: rgba(245, 158, 11, 0.20); }
+    .t-title { font: 700 14.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+    .t-sub { font: 600 12.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+    .t-body { font: 500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+    .t-pill-i { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #4338ca; }
+    .t-pill-e { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #047857; }
+    .t-pill-a { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #b45309; }
+    .ln-i { stroke: #4f46e5; stroke-width: 1.7; fill: none; }
+    .ln-e { stroke: #10b981; stroke-width: 1.7; fill: none; }
+    .arr-i { fill: #4f46e5; }
+    .arr-e { fill: #10b981; }
     @media (prefers-color-scheme: dark) {
-      :root {
-        color: #f1f5f9;
-        --st-bg: rgba(99, 102, 241, 0.07);
-        --st-border: rgba(148, 163, 184, 0.25);
-        --st-card: rgba(99, 102, 241, 0.14);
-        --st-card-stroke: rgba(129, 140, 248, 0.45);
-        --st-center: rgba(79, 70, 229, 0.18);
-        --st-center-stroke: rgba(129, 140, 248, 0.62);
-        --st-subcard: rgba(248, 250, 252, 0.07);
-        --st-guard: rgba(16, 185, 129, 0.14);
-        --st-guard-stroke: rgba(52, 211, 153, 0.48);
-        --st-pill: rgba(129, 140, 248, 0.22);
-        --st-pill-ink: #c7d2fe;
-        --st-guard-pill: rgba(52, 211, 153, 0.22);
-        --st-guard-ink: #6ee7b7;
-        --st-body: rgba(203, 213, 225, 0.9);
-        --st-muted: rgba(148, 163, 184, 0.92);
-        --st-line: rgba(129, 140, 248, 0.92);
-      }
+      .bg-indigo { fill: rgba(129, 140, 248, 0.12); stroke: rgba(129, 140, 248, 0.44); }
+      .bg-indigo-deep { fill: rgba(99, 102, 241, 0.20); stroke: rgba(129, 140, 248, 0.52); }
+      .bg-slate { fill: rgba(148, 163, 184, 0.08); stroke: rgba(148, 163, 184, 0.30); }
+      .bg-emerald { fill: rgba(16, 185, 129, 0.13); stroke: rgba(52, 211, 153, 0.45); }
+      .bg-amber { fill: rgba(245, 158, 11, 0.13); stroke: rgba(251, 191, 36, 0.45); }
+      .pill-i { fill: rgba(129, 140, 248, 0.24); }
+      .pill-e { fill: rgba(52, 211, 153, 0.22); }
+      .pill-a { fill: rgba(251, 191, 36, 0.22); }
+      .t-title { fill: #f1f5f9; }
+      .t-sub { fill: #e2e8f0; }
+      .t-body { fill: #cbd5e1; }
+      .t-pill-i { fill: #c7d2fe; }
+      .t-pill-e { fill: #6ee7b7; }
+      .t-pill-a { fill: #fcd34d; }
+      .ln-i { stroke: #818cf8; }
+      .ln-e { stroke: #34d399; }
+      .arr-i { fill: #818cf8; }
+      .arr-e { fill: #34d399; }
     }
-    .st-frame { fill: var(--st-bg); stroke: var(--st-border); stroke-width: 1.5; }
-    .st-card { fill: var(--st-card); stroke: var(--st-card-stroke); stroke-width: 1.4; }
-    .st-center { fill: var(--st-center); stroke: var(--st-center-stroke); stroke-width: 1.8; }
-    .st-sub { fill: var(--st-subcard); stroke: var(--st-border); stroke-width: 1.1; }
-    .st-guard { fill: var(--st-guard); stroke: var(--st-guard-stroke); stroke-width: 1.4; }
-    .st-pill { fill: var(--st-pill); }
-    .st-pill-text { fill: var(--st-pill-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
-    .st-gpill { fill: var(--st-guard-pill); }
-    .st-gpill-text { fill: var(--st-guard-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
-    .st-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 14.5px; font-weight: 700; }
-    .st-sub-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13px; font-weight: 700; }
-    .st-body { fill: var(--st-body); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 12px; }
-    .st-muted { fill: var(--st-muted); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; }
-    .st-conn { stroke: var(--st-line); stroke-width: 2; }
-    .st-arrow-head { fill: var(--st-line); }
-    .st-badge-text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
   </style>
 
-  <rect x="2" y="2" width="916" height="336" rx="16" class="st-frame"/>
+  <!-- Left Column: Local Authenticated CLIs -->
+  <rect x="8" y="14" width="206" height="312" rx="12" class="bg-slate"/>
+  <rect x="20" y="28" width="118" height="22" rx="11" class="pill-i"/>
+  <text x="31" y="43" class="t-pill-i">本机已登录 CLI</text>
+  <text x="20" y="72" class="t-title">免托管 API Key 调度</text>
+  <text x="20" y="92" class="t-body">直接复用本机已有登录态</text>
 
-  <!-- Left Column: Local Inputs & CLI Pool -->
-  <rect x="22" y="24" width="234" height="148" rx="12" class="st-card"/>
-  <rect x="38" y="38" width="84" height="22" rx="11" class="st-pill"/>
-  <text x="80" y="53" text-anchor="middle" class="st-pill-text">01 本机输入源</text>
-  <text x="38" y="80" class="st-title">本地项目与原始材料</text>
-  <text x="38" y="102" class="st-body">• 单仓 / 业务域多仓与版本锁</text>
-  <text x="38" y="122" class="st-body">• 制度文档、业务样表 (.xlsx)</text>
-  <text x="38" y="142" class="st-body">• 外部 IDE 会话与 handoff</text>
-  <text x="38" y="160" class="st-muted">原始只读制度文件写前后零改动</text>
+  <rect x="20" y="108" width="182" height="44" rx="8" class="bg-indigo"/>
+  <text x="32" y="127" class="t-sub">Claude Code</text>
+  <text x="32" y="144" class="t-body">支持一键安装与派单</text>
 
-  <rect x="22" y="186" width="234" height="130" rx="12" class="st-card"/>
-  <rect x="38" y="200" width="98" height="22" rx="11" class="st-pill"/>
-  <text x="87" y="215" text-anchor="middle" class="st-pill-text">02 本机 CLI 池</text>
-  <text x="38" y="242" class="st-title">免托管 API Key 驱动引擎</text>
-  <text x="38" y="264" class="st-body">• Claude Code / Codex</text>
-  <text x="38" y="284" class="st-body">• Kimi Code / DeepSeek DSH</text>
-  <text x="38" y="304" class="st-muted">支持主执行者与异构独立审阅分工</text>
+  <rect x="20" y="160" width="182" height="44" rx="8" class="bg-indigo"/>
+  <text x="32" y="179" class="t-sub">OpenAI Codex</text>
+  <text x="32" y="196" class="t-body">支持一键安装与派单</text>
 
-  <line x1="260" y1="98" x2="294" y2="128" class="st-conn" marker-end="url(#st-arrow)"/>
-  <line x1="260" y1="248" x2="294" y2="218" class="st-conn" marker-end="url(#st-arrow)"/>
+  <rect x="20" y="212" width="182" height="44" rx="8" class="bg-slate"/>
+  <text x="32" y="231" class="t-sub">Kimi Code</text>
+  <text x="32" y="248" class="t-body">本机装好登录即接管</text>
 
-  <!-- Center Column: Single-port Loopback Orchestrator -->
-  <rect x="300" y="22" width="336" height="296" rx="14" class="st-center"/>
-  <rect x="318" y="36" width="176" height="24" rx="12" fill="url(#st-accent)"/>
-  <text x="406" y="52" text-anchor="middle" class="st-badge-text">单端口回环服务 127.0.0.1:57630</text>
-  <text x="318" y="82" class="st-title">Skill Family Studio 编排核心</text>
+  <rect x="20" y="264" width="182" height="44" rx="8" class="bg-slate"/>
+  <text x="32" y="283" class="t-sub">DeepSeek Harness</text>
+  <text x="32" y="300" class="t-body">手动安装（需 Node 24.9+）</text>
 
-  <rect x="318" y="96" width="300" height="46" rx="8" class="st-sub"/>
-  <text x="332" y="116" class="st-sub-title">五阶段工作台 + 右侧常驻准出体检单</text>
-  <text x="332" y="134" class="st-muted">① 构想对话 → ② 方案设计 → ③ 开发 → ④ 盲测 → ⑤ 发布</text>
+  <!-- Center Column: Studio Single-Port Orchestrator -->
+  <rect x="246" y="14" width="286" height="312" rx="12" class="bg-indigo-deep"/>
+  <rect x="260" y="28" width="160" height="22" rx="11" class="pill-i"/>
+  <text x="272" y="43" class="t-pill-i">单端口本地回环编排台</text>
+  <text x="260" y="72" class="t-title">Skill Family Studio</text>
+  <text x="260" y="92" class="t-body">默认 127.0.0.1:57630，离线可运行</text>
 
-  <rect x="318" y="152" width="300" height="46" rx="8" class="st-sub"/>
-  <text x="332" y="172" class="st-sub-title">统一执行事务 + 按仓全写者短租约</text>
-  <text x="332" y="190" class="st-muted">写前像快照、内联 Diff 归因、CAS 原子放弃回滚</text>
+  <rect x="260" y="108" width="258" height="62" rx="8" class="bg-slate"/>
+  <text x="272" y="129" class="t-sub">五阶段闭环主线（⌘E 切专业全景）</text>
+  <text x="272" y="148" class="t-body">① 构想 → ② 设计 → ③ 开发</text>
+  <text x="272" y="164" class="t-body">→ ④ 盲测 → ⑤ 发布与交付</text>
 
-  <rect x="318" y="208" width="300" height="46" rx="8" class="st-sub"/>
-  <text x="332" y="228" class="st-sub-title">零字节选表防泄密 + 跨端口安全守卫</text>
-  <text x="332" y="246" class="st-muted">高敏列假数字替身、精确 Origin 校验与 CSRF 令牌</text>
+  <rect x="260" y="180" width="258" height="62" rx="8" class="bg-slate"/>
+  <text x="272" y="201" class="t-sub">按仓短租约与改动前快照</text>
+  <text x="272" y="220" class="t-body">单仓串行防踩踏，多仓并行不阻塞</text>
+  <text x="272" y="236" class="t-body">归因 Diff 卡片 + CAS 原子放弃</text>
 
-  <text x="318" y="278" class="st-body">⌘E 无损切换「标准五步」与「专业全景」</text>
-  <text x="318" y="298" class="st-muted">常规全程离线运行，仅经人工确认才联网安装缺项</text>
+  <rect x="260" y="252" width="258" height="62" rx="8" class="bg-emerald"/>
+  <text x="272" y="273" class="t-sub">本地隐私与防跨站护栏</text>
+  <text x="272" y="292" class="t-body">选表零字节不入模 + 高敏列假数字</text>
+  <text x="272" y="308" class="t-body">同源回环校验 + 受控写入人工确认</text>
 
-  <line x1="640" y1="112" x2="674" y2="96" class="st-conn" marker-end="url(#st-arrow)"/>
-  <line x1="640" y1="228" x2="674" y2="246" class="st-conn" marker-end="url(#st-arrow)"/>
+  <!-- Right Column: Out-of-Repo State & Colleague Console -->
+  <rect x="564" y="14" width="208" height="148" rx="12" class="bg-emerald"/>
+  <rect x="576" y="28" width="118" height="22" rx="11" class="pill-e"/>
+  <text x="588" y="43" class="t-pill-e">仓外隔离运行态</text>
+  <text x="576" y="72" class="t-title">~/.skill-family-studio</text>
+  <text x="576" y="94" class="t-body">- 审阅批注与澄清状态</text>
+  <text x="576" y="114" class="t-body">- 盲测题库与 v1/v2 指针</text>
+  <text x="576" y="134" class="t-body">- 常规浏览不改目标仓库</text>
+  <text x="576" y="152" class="t-body">（沙箱试跑写仓内专目录）</text>
 
-  <!-- Right Column: Off-repo Runtime & Colleague Runner -->
-  <rect x="680" y="24" width="218" height="148" rx="12" class="st-guard"/>
-  <rect x="696" y="38" width="112" height="22" rx="11" class="st-gpill"/>
-  <text x="752" y="53" text-anchor="middle" class="st-gpill-text">03 仓外隔离运行态</text>
-  <text x="696" y="80" class="st-title">~/.skill-family-studio/</text>
-  <text x="696" y="102" class="st-body">• reviews.json 批注台账</text>
-  <text x="696" y="122" class="st-body">• clarify-state 独立澄清态</text>
-  <text x="696" y="142" class="st-body">• eval-vault 单源盲测库</text>
-  <text x="696" y="160" class="st-muted">不弄脏受审仓库 Git 工作区</text>
+  <rect x="564" y="178" width="208" height="148" rx="12" class="bg-amber"/>
+  <rect x="576" y="192" width="118" height="22" rx="11" class="pill-a"/>
+  <text x="588" y="207" class="t-pill-a">同事纯净运行台</text>
+  <text x="576" y="236" class="t-title">物理隔离只读消费</text>
+  <text x="576" y="258" class="t-body">- 隐藏会话池与代码编辑</text>
+  <text x="576" y="278" class="t-body">- 仅看已发布 v1 正式版</text>
+  <text x="576" y="298" class="t-body">- 支持验收签字与 #RET 退回</text>
+  <text x="576" y="316" class="t-body">- .skillpack 净室离线分享</text>
 
-  <rect x="680" y="186" width="218" height="130" rx="12" class="st-guard"/>
-  <rect x="696" y="200" width="112" height="22" rx="11" class="st-gpill"/>
-  <text x="752" y="215" text-anchor="middle" class="st-gpill-text">04 同事纯净运行台</text>
-  <text x="696" y="242" class="st-title">双角色物理隔离交付</text>
-  <text x="696" y="264" class="st-body">• 隐藏会话池与研发编辑控件</text>
-  <text x="696" y="284" class="st-body">• 签字放行 + #RET 退回队列</text>
-  <text x="696" y="304" class="st-muted">支持白名单净室 .skillpack 分享</text>
+  <!-- Arrows -->
+  <path d="M 214 170 L 244 170" class="ln-i" marker-end="url(#arr-indigo)"/>
+  <path d="M 532 90 L 562 90" class="ln-e" marker-end="url(#arr-emerald)"/>
+  <path d="M 532 252 L 562 252" class="ln-e" marker-end="url(#arr-emerald)"/>
 </svg>

@@ -1,106 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="多 CLI 池分工、按仓短租约与 CAS 原子修订闭环示意图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 282" role="img" aria-label="多智能体按仓短租约并发与归因 Diff 事务闭环图">
   <defs>
-    <marker id="tx-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 z" class="tx-arrow-head"/>
+    <marker id="arr-m1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-i"/>
+    </marker>
+    <marker id="arr-m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-e"/>
+    </marker>
+    <marker id="arr-m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" class="arr-r"/>
     </marker>
   </defs>
   <style>
-    :root {
-      color-scheme: light dark;
-      color: #0f172a;
-      --tx-bg: rgba(99, 102, 241, 0.04);
-      --tx-border: rgba(100, 116, 139, 0.28);
-      --tx-card: rgba(99, 102, 241, 0.08);
-      --tx-stroke: rgba(99, 102, 241, 0.38);
-      --tx-green: rgba(16, 185, 129, 0.09);
-      --tx-green-stroke: rgba(16, 185, 129, 0.44);
-      --tx-amber: rgba(245, 158, 11, 0.09);
-      --tx-amber-stroke: rgba(217, 119, 6, 0.44);
-      --tx-body: rgba(51, 65, 85, 0.88);
-      --tx-line: rgba(79, 70, 229, 0.85);
-      --tx-pill-ink: #4338ca;
-      --tx-pill: rgba(99, 102, 241, 0.16);
-    }
+    .c-i { fill: rgba(79, 70, 229, 0.08); stroke: rgba(79, 70, 229, 0.36); stroke-width: 1.4; }
+    .c-a { fill: rgba(245, 158, 11, 0.10); stroke: rgba(245, 158, 11, 0.42); stroke-width: 1.4; }
+    .c-e { fill: rgba(16, 185, 129, 0.09); stroke: rgba(16, 185, 129, 0.40); stroke-width: 1.4; }
+    .c-r { fill: rgba(239, 68, 68, 0.08); stroke: rgba(239, 68, 68, 0.38); stroke-width: 1.4; }
+    .p-i { fill: rgba(79, 70, 229, 0.16); }
+    .p-a { fill: rgba(245, 158, 11, 0.22); }
+    .p-e { fill: rgba(16, 185, 129, 0.18); }
+    .p-r { fill: rgba(239, 68, 68, 0.18); }
+    .t-h { font: 700 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+    .t-b { font: 500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+    .t-pi { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #4338ca; }
+    .t-pa { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #b45309; }
+    .t-pe { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #047857; }
+    .t-pr { font: 700 11.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; fill: #b91c1c; }
+    .ln-i { stroke: #4f46e5; stroke-width: 1.6; fill: none; }
+    .ln-e { stroke: #10b981; stroke-width: 1.6; fill: none; }
+    .ln-r { stroke: #ef4444; stroke-width: 1.6; fill: none; }
+    .arr-i { fill: #4f46e5; }
+    .arr-e { fill: #10b981; }
+    .arr-r { fill: #ef4444; }
     @media (prefers-color-scheme: dark) {
-      :root {
-        color: #f1f5f9;
-        --tx-bg: rgba(99, 102, 241, 0.07);
-        --tx-border: rgba(148, 163, 184, 0.25);
-        --tx-card: rgba(99, 102, 241, 0.15);
-        --tx-stroke: rgba(129, 140, 248, 0.46);
-        --tx-green: rgba(16, 185, 129, 0.15);
-        --tx-green-stroke: rgba(52, 211, 153, 0.48);
-        --tx-amber: rgba(245, 158, 11, 0.15);
-        --tx-amber-stroke: rgba(251, 191, 36, 0.5);
-        --tx-body: rgba(203, 213, 225, 0.9);
-        --tx-line: rgba(129, 140, 248, 0.92);
-        --tx-pill-ink: #c7d2fe;
-        --tx-pill: rgba(129, 140, 248, 0.22);
-      }
+      .c-i { fill: rgba(129, 140, 248, 0.12); stroke: rgba(129, 140, 248, 0.45); }
+      .c-a { fill: rgba(245, 158, 11, 0.13); stroke: rgba(251, 191, 36, 0.46); }
+      .c-e { fill: rgba(16, 185, 129, 0.13); stroke: rgba(52, 211, 153, 0.45); }
+      .c-r { fill: rgba(239, 68, 68, 0.13); stroke: rgba(248, 113, 113, 0.45); }
+      .p-i { fill: rgba(129, 140, 248, 0.24); }
+      .p-a { fill: rgba(251, 191, 36, 0.24); }
+      .p-e { fill: rgba(52, 211, 153, 0.22); }
+      .p-r { fill: rgba(248, 113, 113, 0.22); }
+      .t-h { fill: #f1f5f9; }
+      .t-b { fill: #cbd5e1; }
+      .t-pi { fill: #c7d2fe; }
+      .t-pa { fill: #fcd34d; }
+      .t-pe { fill: #6ee7b7; }
+      .t-pr { fill: #fca5a5; }
+      .ln-i { stroke: #818cf8; }
+      .ln-e { stroke: #34d399; }
+      .ln-r { stroke: #f87171; }
+      .arr-i { fill: #818cf8; }
+      .arr-e { fill: #34d399; }
+      .arr-r { fill: #f87171; }
     }
-    .tx-frame { fill: var(--tx-bg); stroke: var(--tx-border); stroke-width: 1.5; }
-    .tx-card { fill: var(--tx-card); stroke: var(--tx-stroke); stroke-width: 1.4; }
-    .tx-green { fill: var(--tx-green); stroke: var(--tx-green-stroke); stroke-width: 1.4; }
-    .tx-amber { fill: var(--tx-amber); stroke: var(--tx-amber-stroke); stroke-width: 1.4; }
-    .tx-pill { fill: var(--tx-pill); }
-    .tx-pill-text { fill: var(--tx-pill-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
-    .tx-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; }
-    .tx-body { fill: var(--tx-body); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11.5px; }
-    .tx-conn { stroke: var(--tx-line); stroke-width: 2; }
-    .tx-arrow-head { fill: var(--tx-line); }
   </style>
 
-  <rect x="2" y="2" width="916" height="266" rx="16" class="tx-frame"/>
+  <!-- Step 1 -->
+  <rect x="8" y="14" width="180" height="252" rx="11" class="c-i"/>
+  <rect x="20" y="28" width="84" height="22" rx="11" class="p-i"/>
+  <text x="30" y="43" class="t-pi">01 会话派发</text>
+  <text x="20" y="72" class="t-h">选择执行引擎</text>
+  <text x="20" y="96" class="t-b">- 按任务选定 CLI 引擎</text>
+  <text x="20" y="118" class="t-b">- 流式输出与实时 Token</text>
+  <text x="20" y="140" class="t-b">- 权限中断可原地续跑</text>
+  <text x="20" y="162" class="t-b">- 支持换宿主带摘要分叉</text>
+  <text x="20" y="184" class="t-b">- 单宿主标同模型提示</text>
+  <text x="20" y="206" class="t-b">- 双宿主支持异构复核</text>
+  <text x="20" y="246" class="t-b">异常中止仍保留已写归因</text>
 
-  <!-- Box 1: Multi-CLI Dispatch -->
-  <rect x="22" y="28" width="198" height="214" rx="12" class="tx-card"/>
-  <rect x="38" y="42" width="88" height="20" rx="10" class="tx-pill"/>
-  <text x="82" y="56" text-anchor="middle" class="tx-pill-text">01 多 CLI 派发</text>
-  <text x="38" y="82" class="tx-title">主执行 + 异构审阅</text>
-  <text x="38" y="106" class="tx-body">• 主执行者负责改稿写码</text>
-  <text x="38" y="128" class="tx-body">• 另一家 CLI 独立只读审阅</text>
-  <text x="38" y="150" class="tx-body">• 换宿主自动带摘要分叉</text>
-  <text x="38" y="172" class="tx-body">• 恒定工作目录防续聊断裂</text>
-  <text x="38" y="198" class="tx-body">• 单宿主诚实标“同模型自审”</text>
+  <!-- Step 2 -->
+  <rect x="210" y="14" width="180" height="252" rx="11" class="c-a"/>
+  <rect x="222" y="28" width="96" height="22" rx="11" class="p-a"/>
+  <text x="232" y="43" class="t-pa">02 按仓短租约</text>
+  <text x="222" y="72" class="t-h">防踩踏与写前快照</text>
+  <text x="222" y="96" class="t-b">- 同仓（按路径哈希）排队</text>
+  <text x="222" y="118" class="t-b">- 不同仓库可并行执行</text>
+  <text x="222" y="140" class="t-b">- 进程退出即自动释锁</text>
+  <text x="222" y="162" class="t-b">- 默认不创建 Git Worktree</text>
+  <text x="222" y="184" class="t-b">- 落盘前保存修改前快照</text>
+  <text x="222" y="206" class="t-b">- 锁住只读原件防误改</text>
+  <text x="222" y="246" class="t-b">仅授权写集允许落盘</text>
 
-  <line x1="224" y1="135" x2="248" y2="135" class="tx-conn" marker-end="url(#tx-arrow)"/>
+  <!-- Step 3 -->
+  <rect x="412" y="14" width="180" height="252" rx="11" class="c-i"/>
+  <rect x="424" y="28" width="84" height="22" rx="11" class="p-i"/>
+  <text x="434" y="43" class="t-pi">03 归因账本</text>
+  <text x="424" y="72" class="t-h">归因 Diff 卡片</text>
+  <text x="424" y="96" class="t-b">- 区分新增 / 修改 / 删除</text>
+  <text x="424" y="118" class="t-b">- 二分智能体与外部改动</text>
+  <text x="424" y="140" class="t-b">- 待定改动自动挂起确认</text>
+  <text x="424" y="162" class="t-b">- pending_confirm 阻断发布</text>
+  <text x="424" y="184" class="t-b">- 逐文件审阅行级差异</text>
+  <text x="424" y="206" class="t-b">- 支持安全中止并结算</text>
+  <text x="424" y="246" class="t-b">未确认前绝不放行上线</text>
 
-  <!-- Box 2: Per-Repo Write Lease -->
-  <rect x="254" y="28" width="204" height="214" rx="12" class="tx-amber"/>
-  <rect x="270" y="42" width="96" height="20" rx="10" class="tx-pill"/>
-  <text x="318" y="56" text-anchor="middle" class="tx-pill-text">02 按仓短租约</text>
-  <text x="270" y="82" class="tx-title">全写者排队 + 写前像</text>
-  <text x="270" y="106" class="tx-body">• 覆盖智能体/需求/锁/回滚</text>
-  <text x="270" y="128" class="tx-body">• 落盘前无上限采集前像</text>
-  <text x="270" y="150" class="tx-body">• 派生文件与原制度受护</text>
-  <text x="270" y="172" class="tx-body">• 进程退出即刻释锁</text>
-  <text x="270" y="198" class="tx-body">• 只读思考与跨仓并发不阻塞</text>
+  <!-- Step 4a & 4b -->
+  <rect x="614" y="14" width="158" height="118" rx="11" class="c-e"/>
+  <rect x="626" y="26" width="82" height="22" rx="11" class="p-e"/>
+  <text x="636" y="41" class="t-pe">04A 采纳</text>
+  <text x="626" y="70" class="t-h">确认采纳改动</text>
+  <text x="626" y="92" class="t-b">清零待确认挂起态</text>
+  <text x="626" y="112" class="t-b">衔接测试与发布门禁</text>
 
-  <line x1="462" y1="135" x2="486" y2="135" class="tx-conn" marker-end="url(#tx-arrow)"/>
+  <rect x="614" y="148" width="158" height="118" rx="11" class="c-r"/>
+  <rect x="626" y="160" width="82" height="22" rx="11" class="p-r"/>
+  <text x="636" y="175" class="t-pr">04B 放弃</text>
+  <text x="626" y="204" class="t-h">CAS 原子回滚</text>
+  <text x="626" y="226" class="t-b">按快照恢复磁盘文件</text>
+  <text x="626" y="246" class="t-b">外部改过则 409 止步</text>
 
-  <!-- Box 3: Diff Attribution -->
-  <rect x="492" y="28" width="194" height="214" rx="12" class="tx-card"/>
-  <rect x="508" y="42" width="88" height="20" rx="10" class="tx-pill"/>
-  <text x="552" y="56" text-anchor="middle" class="tx-pill-text">03 归因账本</text>
-  <text x="508" y="82" class="tx-title">诚实三分 Diff 卡片</text>
-  <text x="508" y="106" class="tx-body">• 区分智能体改动与外部改动</text>
-  <text x="508" y="128" class="tx-body">• 中止轮次照常入账出 Diff</text>
-  <text x="508" y="150" class="tx-body">• 审阅项自动回流“审阅中”</text>
-  <text x="508" y="172" class="tx-body">• 标记 pending_confirm</text>
-  <text x="508" y="198" class="tx-body">• 未确认前自动锁死发布门禁</text>
-
-  <line x1="690" y1="92" x2="714" y2="82" class="tx-conn" marker-end="url(#tx-arrow)"/>
-  <line x1="690" y1="178" x2="714" y2="188" class="tx-conn" marker-end="url(#tx-arrow)"/>
-
-  <!-- Box 4A: Confirm -->
-  <rect x="720" y="28" width="178" height="98" rx="12" class="tx-green"/>
-  <text x="736" y="56" class="tx-title">确认采纳</text>
-  <text x="736" y="80" class="tx-body">• 解除 pending_confirm</text>
-  <text x="736" y="102" class="tx-body">• 进入测试与门禁验收</text>
-
-  <!-- Box 4B: CAS Rollback -->
-  <rect x="720" y="144" width="178" height="98" rx="12" class="tx-amber"/>
-  <text x="736" y="172" class="tx-title">CAS 原子放弃</text>
-  <text x="736" y="196" class="tx-body">• 核对磁盘哈希后还原前像</text>
-  <text x="736" y="218" class="tx-body">• 已被覆盖则返 409 防误删</text>
+  <!-- Arrows -->
+  <path d="M 188 140 L 208 140" class="ln-i" marker-end="url(#arr-m1)"/>
+  <path d="M 390 140 L 410 140" class="ln-i" marker-end="url(#arr-m1)"/>
+  <path d="M 592 92 L 612 73" class="ln-e" marker-end="url(#arr-m2)"/>
+  <path d="M 592 188 L 612 207" class="ln-r" marker-end="url(#arr-m3)"/>
 </svg>
