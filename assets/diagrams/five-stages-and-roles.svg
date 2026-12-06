@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Skill Family Studio 五阶段闭环主线与同事端退回回流图">
+  <defs>
+    <linearGradient id="fs-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#3730a3"/>
+    </linearGradient>
+    <marker id="fs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="fs-arrow-head"/>
+    </marker>
+    <marker id="fs-ret-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="fs-ret-head"/>
+    </marker>
+  </defs>
+  <style>
+    :root {
+      color-scheme: light dark;
+      color: #0f172a;
+      --fs-bg: rgba(99, 102, 241, 0.04);
+      --fs-border: rgba(100, 116, 139, 0.28);
+      --fs-card: rgba(99, 102, 241, 0.07);
+      --fs-card-stroke: rgba(99, 102, 241, 0.36);
+      --fs-ret: rgba(245, 158, 11, 0.09);
+      --fs-ret-stroke: rgba(217, 119, 6, 0.48);
+      --fs-ret-ink: #b45309;
+      --fs-pill: rgba(99, 102, 241, 0.16);
+      --fs-pill-ink: #4338ca;
+      --fs-body: rgba(51, 65, 85, 0.88);
+      --fs-line: rgba(79, 70, 229, 0.85);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color: #f1f5f9;
+        --fs-bg: rgba(99, 102, 241, 0.07);
+        --fs-border: rgba(148, 163, 184, 0.25);
+        --fs-card: rgba(99, 102, 241, 0.14);
+        --fs-card-stroke: rgba(129, 140, 248, 0.45);
+        --fs-ret: rgba(245, 158, 11, 0.14);
+        --fs-ret-stroke: rgba(251, 191, 36, 0.5);
+        --fs-ret-ink: #fcd34d;
+        --fs-pill: rgba(129, 140, 248, 0.22);
+        --fs-pill-ink: #c7d2fe;
+        --fs-body: rgba(203, 213, 225, 0.9);
+        --fs-line: rgba(129, 140, 248, 0.92);
+      }
+    }
+    .fs-frame { fill: var(--fs-bg); stroke: var(--fs-border); stroke-width: 1.5; }
+    .fs-card { fill: var(--fs-card); stroke: var(--fs-card-stroke); stroke-width: 1.4; }
+    .fs-ret-box { fill: var(--fs-ret); stroke: var(--fs-ret-stroke); stroke-width: 1.4; }
+    .fs-pill { fill: var(--fs-pill); }
+    .fs-pill-text { fill: var(--fs-pill-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
+    .fs-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; }
+    .fs-body { fill: var(--fs-body); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11.5px; }
+    .fs-ret-text { fill: var(--fs-ret-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 12px; font-weight: 700; }
+    .fs-conn { stroke: var(--fs-line); stroke-width: 2; }
+    .fs-arrow-head { fill: var(--fs-line); }
+    .fs-ret-line { stroke: var(--fs-ret-stroke); stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+    .fs-ret-head { fill: var(--fs-ret-ink); }
+    .fs-end-title { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; }
+    .fs-end-body { fill: #e0e7ff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11.5px; }
+    .fs-end-pill { fill: #ffffff; fill-opacity: 0.2; }
+    .fs-end-pill-text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
+  </style>
+
+  <rect x="2" y="2" width="916" height="296" rx="16" class="fs-frame"/>
+
+  <!-- Stage 1 -->
+  <rect x="20" y="26" width="156" height="150" rx="12" class="fs-card"/>
+  <rect x="34" y="40" width="60" height="20" rx="10" class="fs-pill"/>
+  <text x="64" y="54" text-anchor="middle" class="fs-pill-text">第 1 步</text>
+  <text x="34" y="80" class="fs-title">① 构想与对话</text>
+  <text x="34" y="102" class="fs-body">• @真实文件防泄密</text>
+  <text x="34" y="122" class="fs-body">• grill-me 单题追问</text>
+  <text x="34" y="142" class="fs-body">• 四维体检 + 红线锁</text>
+  <text x="34" y="162" class="fs-body">• 左栏可续聊会话</text>
+
+  <line x1="178" y1="101" x2="196" y2="101" class="fs-conn" marker-end="url(#fs-arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="200" y="26" width="156" height="150" rx="12" class="fs-card"/>
+  <rect x="214" y="40" width="60" height="20" rx="10" class="fs-pill"/>
+  <text x="244" y="54" text-anchor="middle" class="fs-pill-text">第 2 步</text>
+  <text x="214" y="80" class="fs-title">② 方案设计</text>
+  <text x="214" y="102" class="fs-body">• 需求清单全可点开</text>
+  <text x="214" y="122" class="fs-body">• 审阅原地异步修订</text>
+  <text x="214" y="142" class="fs-body">• 内联 Diff / CAS 回滚</text>
+  <text x="214" y="162" class="fs-body">• 宽屏图谱与目录树</text>
+
+  <line x1="358" y1="101" x2="376" y2="101" class="fs-conn" marker-end="url(#fs-arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="380" y="26" width="156" height="150" rx="12" class="fs-card"/>
+  <rect x="394" y="40" width="60" height="20" rx="10" class="fs-pill"/>
+  <text x="424" y="54" text-anchor="middle" class="fs-pill-text">第 3 步</text>
+  <text x="394" y="80" class="fs-title">③ 开发与任务</text>
+  <text x="394" y="102" class="fs-body">• 按仓短租约防踩踏</text>
+  <text x="394" y="122" class="fs-body">• 流式观战与中止</text>
+  <text x="394" y="142" class="fs-body">• 换宿主分叉审阅</text>
+  <text x="394" y="162" class="fs-body">• 外部 IDE 编队监控</text>
+
+  <line x1="538" y1="101" x2="556" y2="101" class="fs-conn" marker-end="url(#fs-arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect x="560" y="26" width="156" height="150" rx="12" class="fs-card"/>
+  <rect x="574" y="40" width="60" height="20" rx="10" class="fs-pill"/>
+  <text x="604" y="54" text-anchor="middle" class="fs-pill-text">第 4 步</text>
+  <text x="574" y="80" class="fs-title">④ 测试与盲测</text>
+  <text x="574" y="102" class="fs-body">• 用例点开原地补修</text>
+  <text x="574" y="122" class="fs-body">• eval-vault 人工盲测</text>
+  <text x="574" y="142" class="fs-body">• 最小样例隔离试跑</text>
+  <text x="574" y="162" class="fs-body">• 三真值准出体检</text>
+
+  <line x1="718" y1="101" x2="736" y2="101" class="fs-conn" marker-end="url(#fs-arrow)"/>
+
+  <!-- Stage 5 -->
+  <rect x="740" y="26" width="160" height="150" rx="12" fill="url(#fs-accent)"/>
+  <rect x="754" y="40" width="60" height="20" rx="10" class="fs-end-pill"/>
+  <text x="784" y="54" text-anchor="middle" class="fs-end-pill-text">第 5 步</text>
+  <text x="754" y="80" class="fs-end-title">⑤ 试用与发布</text>
+  <text x="754" y="102" class="fs-end-body">• v1 线上 / v2 草稿</text>
+  <text x="754" y="122" class="fs-end-body">• runtimeLlm 声明</text>
+  <text x="754" y="142" class="fs-end-body">• 白名单 .skillpack</text>
+  <text x="754" y="162" class="fs-end-body">• 同事纯净运行台</text>
+
+  <!-- Bottom Return Loop from Colleague Runner -->
+  <rect x="200" y="210" width="700" height="66" rx="12" class="fs-ret-box"/>
+  <text x="220" y="236" class="fs-ret-text">业务同事日常运行闭环（物理隔离只读视角）：核验放行 / 提交 #RET 异常退回队列</text>
+  <text x="220" y="258" class="fs-body">作者端收到 #RET 样本后自动点亮待复核提醒，既在第 ② 步拉起规则修复，又自动加锁沉淀至第 ④ 步 eval-vault 防同类错题复发</text>
+
+  <path d="M 820 178 L 820 206" class="fs-ret-line" marker-end="url(#fs-ret-arrow)"/>
+  <path d="M 278 208 L 278 180" class="fs-ret-line" marker-end="url(#fs-ret-arrow)"/>
+  <path d="M 638 208 L 638 180" class="fs-ret-line" marker-end="url(#fs-ret-arrow)"/>
+</svg>

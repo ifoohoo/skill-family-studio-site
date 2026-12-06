@@ -1,63 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 316" width="920" height="316" role="img" aria-label="Skill Family Studio 单端口架构与零侵入存储示意图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Skill Family Studio 单端口跨智能体编排与仓外隔离架构图">
   <defs>
-    <linearGradient id="st-center-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e293b"/>
-      <stop offset="1" stop-color="#0f172a"/>
+    <linearGradient id="st-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#3730a3"/>
     </linearGradient>
     <marker id="st-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 z" fill="#60a5fa"/>
+      <path d="M 1 1 L 9 5 L 1 9 z" class="st-arrow-head"/>
     </marker>
   </defs>
+  <style>
+    :root {
+      color-scheme: light dark;
+      color: #0f172a;
+      --st-bg: rgba(99, 102, 241, 0.04);
+      --st-border: rgba(100, 116, 139, 0.28);
+      --st-card: rgba(99, 102, 241, 0.07);
+      --st-card-stroke: rgba(99, 102, 241, 0.36);
+      --st-center: rgba(79, 70, 229, 0.08);
+      --st-center-stroke: rgba(79, 70, 229, 0.52);
+      --st-subcard: rgba(15, 23, 42, 0.04);
+      --st-guard: rgba(16, 185, 129, 0.08);
+      --st-guard-stroke: rgba(16, 185, 129, 0.44);
+      --st-pill: rgba(99, 102, 241, 0.15);
+      --st-pill-ink: #4338ca;
+      --st-guard-pill: rgba(16, 185, 129, 0.16);
+      --st-guard-ink: #047857;
+      --st-body: rgba(51, 65, 85, 0.88);
+      --st-muted: rgba(71, 85, 105, 0.82);
+      --st-line: rgba(79, 70, 229, 0.85);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color: #f1f5f9;
+        --st-bg: rgba(99, 102, 241, 0.07);
+        --st-border: rgba(148, 163, 184, 0.25);
+        --st-card: rgba(99, 102, 241, 0.14);
+        --st-card-stroke: rgba(129, 140, 248, 0.45);
+        --st-center: rgba(79, 70, 229, 0.18);
+        --st-center-stroke: rgba(129, 140, 248, 0.62);
+        --st-subcard: rgba(248, 250, 252, 0.07);
+        --st-guard: rgba(16, 185, 129, 0.14);
+        --st-guard-stroke: rgba(52, 211, 153, 0.48);
+        --st-pill: rgba(129, 140, 248, 0.22);
+        --st-pill-ink: #c7d2fe;
+        --st-guard-pill: rgba(52, 211, 153, 0.22);
+        --st-guard-ink: #6ee7b7;
+        --st-body: rgba(203, 213, 225, 0.9);
+        --st-muted: rgba(148, 163, 184, 0.92);
+        --st-line: rgba(129, 140, 248, 0.92);
+      }
+    }
+    .st-frame { fill: var(--st-bg); stroke: var(--st-border); stroke-width: 1.5; }
+    .st-card { fill: var(--st-card); stroke: var(--st-card-stroke); stroke-width: 1.4; }
+    .st-center { fill: var(--st-center); stroke: var(--st-center-stroke); stroke-width: 1.8; }
+    .st-sub { fill: var(--st-subcard); stroke: var(--st-border); stroke-width: 1.1; }
+    .st-guard { fill: var(--st-guard); stroke: var(--st-guard-stroke); stroke-width: 1.4; }
+    .st-pill { fill: var(--st-pill); }
+    .st-pill-text { fill: var(--st-pill-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
+    .st-gpill { fill: var(--st-guard-pill); }
+    .st-gpill-text { fill: var(--st-guard-ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
+    .st-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 14.5px; font-weight: 700; }
+    .st-sub-title { fill: currentColor; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 13px; font-weight: 700; }
+    .st-body { fill: var(--st-body); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 12px; }
+    .st-muted { fill: var(--st-muted); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; }
+    .st-conn { stroke: var(--st-line); stroke-width: 2; }
+    .st-arrow-head { fill: var(--st-line); }
+    .st-badge-text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; font-weight: 700; }
+  </style>
 
-  <!-- Self-contained high-contrast dark slate canvas (legible in both Light & Dark site themes) -->
-  <rect x="2" y="2" width="916" height="312" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="336" rx="16" class="st-frame"/>
 
-  <!-- Left box: Read-only inputs -->
-  <rect x="26" y="32" width="232" height="252" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
-  <rect x="44" y="48" width="76" height="22" rx="11" fill="#334155"/>
-  <text x="82" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">01 只读输入</text>
-  <text x="44" y="92" font-size="14.5" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">只读采集的本地输入源</text>
-  <text x="44" y="120" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 单仓或多仓制品图与版本锁</text>
-  <text x="44" y="144" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 用户故事、需求、场景与设计稿</text>
-  <text x="44" y="168" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• Archify 业务逻辑图 (沙箱隔离)</text>
-  <text x="44" y="192" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 执行计划与测试核收收据</text>
-  <text x="44" y="216" font-size="12.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 多宿主智能体会话记录</text>
-  <text x="44" y="262" font-size="12" font-weight="600" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">✓ 受审仓库 Git 跟踪文件零改动</text>
+  <!-- Left Column: Local Inputs & CLI Pool -->
+  <rect x="22" y="24" width="234" height="148" rx="12" class="st-card"/>
+  <rect x="38" y="38" width="84" height="22" rx="11" class="st-pill"/>
+  <text x="80" y="53" text-anchor="middle" class="st-pill-text">01 本机输入源</text>
+  <text x="38" y="80" class="st-title">本地项目与原始材料</text>
+  <text x="38" y="102" class="st-body">• 单仓 / 业务域多仓与版本锁</text>
+  <text x="38" y="122" class="st-body">• 制度文档、业务样表 (.xlsx)</text>
+  <text x="38" y="142" class="st-body">• 外部 IDE 会话与 handoff</text>
+  <text x="38" y="160" class="st-muted">原始只读制度文件写前后零改动</text>
 
-  <!-- Connector 1 -->
-  <line x1="262" y1="158" x2="298" y2="158" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#st-arrow)"/>
+  <rect x="22" y="186" width="234" height="130" rx="12" class="st-card"/>
+  <rect x="38" y="200" width="98" height="22" rx="11" class="st-pill"/>
+  <text x="87" y="215" text-anchor="middle" class="st-pill-text">02 本机 CLI 池</text>
+  <text x="38" y="242" class="st-title">免托管 API Key 驱动引擎</text>
+  <text x="38" y="264" class="st-body">• Claude Code / Codex</text>
+  <text x="38" y="284" class="st-body">• Kimi Code / DeepSeek DSH</text>
+  <text x="38" y="304" class="st-muted">支持主执行者与异构独立审阅分工</text>
 
-  <!-- Center box: Single-port Loopback Server -->
-  <rect x="306" y="24" width="344" height="268" rx="14" fill="url(#st-center-grad)" stroke="#3b82f6" stroke-width="1.8"/>
-  <text x="326" y="54" font-size="15" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">单端口回环服务 (127.0.0.1:57630)</text>
+  <line x1="260" y1="98" x2="294" y2="128" class="st-conn" marker-end="url(#st-arrow)"/>
+  <line x1="260" y1="248" x2="294" y2="218" class="st-conn" marker-end="url(#st-arrow)"/>
 
-  <rect x="326" y="70" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
-  <text x="342" y="90" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">审阅与对齐 · 宽屏制品图谱</text>
-  <text x="342" y="108" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">故事优先折叠树、三层对齐体检与跨仓互跳</text>
+  <!-- Center Column: Single-port Loopback Orchestrator -->
+  <rect x="300" y="22" width="336" height="296" rx="14" class="st-center"/>
+  <rect x="318" y="36" width="176" height="24" rx="12" fill="url(#st-accent)"/>
+  <text x="406" y="52" text-anchor="middle" class="st-badge-text">单端口回环服务 127.0.0.1:57630</text>
+  <text x="318" y="82" class="st-title">Skill Family Studio 编排核心</text>
 
-  <rect x="326" y="126" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
-  <text x="342" y="146" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">全周期协同 · 模板新建向导</text>
-  <text x="342" y="164" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">编排蓝图防自审校验 + 官方脚手架预演建项</text>
+  <rect x="318" y="96" width="300" height="46" rx="8" class="st-sub"/>
+  <text x="332" y="116" class="st-sub-title">五阶段工作台 + 右侧常驻准出体检单</text>
+  <text x="332" y="134" class="st-muted">① 构想对话 → ② 方案设计 → ③ 开发 → ④ 盲测 → ⑤ 发布</text>
 
-  <rect x="326" y="182" width="304" height="46" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
-  <text x="342" y="202" font-size="13" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">运行监控 · 最小样例试跑</text>
-  <text x="342" y="220" font-size="11.5" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">任务推进树、多宿主编队与禁网沙箱对账</text>
+  <rect x="318" y="152" width="300" height="46" rx="8" class="st-sub"/>
+  <text x="332" y="172" class="st-sub-title">统一执行事务 + 按仓全写者短租约</text>
+  <text x="332" y="190" class="st-muted">写前像快照、内联 Diff 归因、CAS 原子放弃回滚</text>
 
-  <text x="326" y="262" font-size="11.5" font-weight="600" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">安全防线：回环 Origin + X-Studio-Request + CSRF</text>
+  <rect x="318" y="208" width="300" height="46" rx="8" class="st-sub"/>
+  <text x="332" y="228" class="st-sub-title">零字节选表防泄密 + 跨端口安全守卫</text>
+  <text x="332" y="246" class="st-muted">高敏列假数字替身、精确 Origin 校验与 CSRF 令牌</text>
 
-  <!-- Connector 2 -->
-  <line x1="654" y1="158" x2="690" y2="158" stroke="#60a5fa" stroke-width="2" marker-end="url(#st-arrow)"/>
+  <text x="318" y="278" class="st-body">⌘E 无损切换「标准五步」与「专业全景」</text>
+  <text x="318" y="298" class="st-muted">常规全程离线运行，仅经人工确认才联网安装缺项</text>
 
-  <!-- Right box: Controlled local outputs -->
-  <rect x="698" y="32" width="196" height="252" rx="12" fill="#1e293b" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.2"/>
-  <rect x="716" y="48" width="76" height="22" rx="11" fill="#064e3b"/>
-  <text x="754" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#6ee7b7" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">02 受控落盘</text>
-  <text x="716" y="92" font-size="14.5" font-weight="700" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">受控本地输出</text>
-  <text x="716" y="118" font-size="12" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">.skill-family-studio/</text>
-  <text x="716" y="138" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• reviews.json 批注台账</text>
-  <text x="716" y="158" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 项目说明覆写与运行源</text>
-  <text x="716" y="178" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 沙箱试跑密封记录</text>
-  <text x="716" y="212" font-size="12" font-weight="700" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">一键导出交付物</text>
-  <text x="716" y="232" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• Markdown 验收清单</text>
-  <text x="716" y="252" font-size="11.5" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif">• 离线聚合 JSON 快照</text>
+  <line x1="640" y1="112" x2="674" y2="96" class="st-conn" marker-end="url(#st-arrow)"/>
+  <line x1="640" y1="228" x2="674" y2="246" class="st-conn" marker-end="url(#st-arrow)"/>
+
+  <!-- Right Column: Off-repo Runtime & Colleague Runner -->
+  <rect x="680" y="24" width="218" height="148" rx="12" class="st-guard"/>
+  <rect x="696" y="38" width="112" height="22" rx="11" class="st-gpill"/>
+  <text x="752" y="53" text-anchor="middle" class="st-gpill-text">03 仓外隔离运行态</text>
+  <text x="696" y="80" class="st-title">~/.skill-family-studio/</text>
+  <text x="696" y="102" class="st-body">• reviews.json 批注台账</text>
+  <text x="696" y="122" class="st-body">• clarify-state 独立澄清态</text>
+  <text x="696" y="142" class="st-body">• eval-vault 单源盲测库</text>
+  <text x="696" y="160" class="st-muted">不弄脏受审仓库 Git 工作区</text>
+
+  <rect x="680" y="186" width="218" height="130" rx="12" class="st-guard"/>
+  <rect x="696" y="200" width="112" height="22" rx="11" class="st-gpill"/>
+  <text x="752" y="215" text-anchor="middle" class="st-gpill-text">04 同事纯净运行台</text>
+  <text x="696" y="242" class="st-title">双角色物理隔离交付</text>
+  <text x="696" y="264" class="st-body">• 隐藏会话池与研发编辑控件</text>
+  <text x="696" y="284" class="st-body">• 签字放行 + #RET 退回队列</text>
+  <text x="696" y="304" class="st-muted">支持白名单净室 .skillpack 分享</text>
 </svg>
