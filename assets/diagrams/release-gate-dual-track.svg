@@ -77,7 +77,7 @@
   <text x="578" y="43" class="t-pe">v1 线上正式版</text>
   <text x="568" y="72" class="t-h">同事纯净运行台稳跑</text>
   <text x="568" y="96" class="t-b">- 同事只读运行，不受改版干扰</text>
-  <text x="568" y="116" class="t-b">- 白名单净室打包 + SHA-256</text>
+  <text x="568" y="116" class="t-b">- 小网页双口令 + SHA-256 校验</text>
   <text x="568" y="136" class="t-b">- 支持一键回滚至前一正式版</text>
 
   <!-- Bottom Right: v2 Isolated Draft -->

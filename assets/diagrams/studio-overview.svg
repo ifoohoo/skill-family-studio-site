@@ -76,7 +76,7 @@
   <rect x="260" y="28" width="160" height="22" rx="11" class="pill-i"/>
   <text x="272" y="43" class="t-pill-i">单端口本地回环编排台</text>
   <text x="260" y="72" class="t-title">Skill Family Studio</text>
-  <text x="260" y="92" class="t-body">默认 127.0.0.1:57630，离线可运行</text>
+  <text x="260" y="92" class="t-body">默认 127.0.0.1:57630 本机编排</text>
 
   <rect x="260" y="108" width="258" height="62" rx="8" class="bg-slate"/>
   <text x="272" y="129" class="t-sub">五阶段闭环主线（⌘E 切专业全景）</text>
@@ -110,7 +110,7 @@
   <text x="576" y="258" class="t-body">- 隐藏会话池与代码编辑</text>
   <text x="576" y="278" class="t-body">- 仅看已发布 v1 正式版</text>
   <text x="576" y="298" class="t-body">- 支持验收签字与 #RET 退回</text>
-  <text x="576" y="316" class="t-body">- .skillpack 净室离线分享</text>
+  <text x="576" y="316" class="t-body">- 内网小网页直开 / .skillpack</text>
 
   <!-- Arrows -->
   <path d="M 214 170 L 244 170" class="ln-i" marker-end="url(#arr-indigo)"/>

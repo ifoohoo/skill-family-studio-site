@@ -92,7 +92,7 @@
   <text x="642" y="66" class="t-h">试用与发布</text>
   <text x="642" y="88" class="t-b">三真值门禁解锁</text>
   <text x="642" y="106" class="t-b">v1 正式 / v2 草稿</text>
-  <text x="642" y="124" class="t-b">导出 .skillpack</text>
+  <text x="642" y="124" class="t-b">内网小网页/交付包</text>
   <text x="642" y="144" class="t-b">产出：同事可用版</text>
 
   <!-- Horizontal forward arrows -->
@@ -105,7 +105,7 @@
   <rect x="8" y="214" width="764" height="80" rx="11" class="c-a"/>
   <rect x="22" y="226" width="166" height="22" rx="11" class="p-a"/>
   <text x="32" y="241" class="t-pa">同事纯净运行台与退回闭环</text>
-  <text x="22" y="266" class="t-b">业务同事在只读运行台直接试用 v1 正式版并签字放行；若发现误放或误拦，提交 #RET 异常退回单通知作者。</text>
+  <text x="22" y="266" class="t-b">业务同事通过内网小网页链接（浏览器免装直开）或只读运行台试用 v1 并签字放行；发现误判可提交 #RET 退回单。</text>
   <text x="22" y="284" class="t-b">作者在控制台一键拉起规则修复会话，并可在复核时通过「涂黑存入校验题库」将错例固锁进 eval-vault 回归。</text>
 
   <!-- Labeled Return Arrows -->

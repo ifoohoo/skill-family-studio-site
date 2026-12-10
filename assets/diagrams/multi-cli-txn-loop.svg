@@ -61,8 +61,8 @@
   <text x="30" y="43" class="t-pi">01 会话派发</text>
   <text x="20" y="72" class="t-h">选择执行引擎</text>
   <text x="20" y="96" class="t-b">- 按任务选定 CLI 引擎</text>
-  <text x="20" y="118" class="t-b">- 流式输出与实时 Token</text>
-  <text x="20" y="140" class="t-b">- 权限中断可原地续跑</text>
+  <text x="20" y="118" class="t-b">- 双向持久会话与断线续连</text>
+  <text x="20" y="140" class="t-b">- 原位权限审批与实时纠偏</text>
   <text x="20" y="162" class="t-b">- 支持换宿主带摘要分叉</text>
   <text x="20" y="184" class="t-b">- 单宿主标同模型提示</text>
   <text x="20" y="206" class="t-b">- 双宿主支持异构复核</text>
